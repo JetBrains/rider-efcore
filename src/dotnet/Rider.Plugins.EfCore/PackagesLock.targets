@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <PackageLock Include="JetBrains.Lifetimes" Version="2026.3.2" />
-    <PackageLock Include="JetBrains.RdFramework" Version="2026.3.2" />
+    <PackageLock Include="JetBrains.Lifetimes" Version="2027.1.0" />
+    <PackageLock Include="JetBrains.RdFramework" Version="2027.1.0" />
     <PackageLock Include="JetBrains.NuGet.Packaging" Version="7.11.20261006.180" />
     <PackageLock Include="JetBrains.NuGet.Versioning" Version="7.11.20261006.180" />
   </ItemGroup>
