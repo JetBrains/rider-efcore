@@ -34,6 +34,7 @@
   <dependencies>
     <plugin id="org.jetbrains.plugins.terminal"/>
     <module name="intellij.database"/>
+    <module name="intellij.database.icons"/>
     <module name="intellij.database.impl"/>
     <module name="intellij.libraries.jackson"/>
     <module name="intellij.libraries.jackson.databind"/>
