@@ -9,6 +9,7 @@ using JetBrains.ReSharper.Feature.Services.Daemon;
 using JetBrains.ReSharper.Psi;
 using JetBrains.ReSharper.Psi.CSharp;
 using JetBrains.Rider.Backend.Env;
+using Rider.Plugins.EfCore.BuildScript;
 using Rider.Plugins.EfCore;
 
 namespace Rider.Plugins.EfCore
@@ -32,5 +33,7 @@ namespace Rider.Plugins.EfCoreActivator
 {
   [ZoneActivator]
   [ZoneMarker(typeof(IRiderBackendFeatureEnvironmentZone))]
-  public class EfPluginActivator : IActivate<IRiderEfCoreZone>;
+  public class EfPluginActivator(RiderPluginManager riderPluginManager)
+    : RiderPluginZoneActivator(riderPluginManager, EfCoreInRiderProduct.PluginId),
+      IActivateDynamic<IRiderEfCoreZone>;
 }
