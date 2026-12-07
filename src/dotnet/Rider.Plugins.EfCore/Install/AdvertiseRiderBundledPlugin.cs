@@ -1,4 +1,5 @@
 using JetBrains.Build;
+using JetBrains.Rider.Backend.BuildScript;
 using JetBrains.Rider.Backend.Install;
 using Rider.Plugins.EfCore.BuildScript;
 
@@ -12,7 +13,7 @@ public static class AdvertiseRiderBundledPlugin
     return new RiderBundledProductArtifact(
       EfCoreInRiderProduct.ProductTechnicalName,
       EfCoreInRiderProduct.ThisSubplatformName,
-      EfCoreInRiderProduct.DotFilesFolder,
+      RiderLocations.DotFilesFolder,
       allowCommonPluginFiles: false);
   }
 }
