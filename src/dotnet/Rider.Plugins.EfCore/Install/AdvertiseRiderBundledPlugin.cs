@@ -1,5 +1,4 @@
 using JetBrains.Build;
-using JetBrains.Rider.Backend.BuildScript;
 using JetBrains.Rider.Backend.Install;
 using Rider.Plugins.EfCore.BuildScript;
 
@@ -10,9 +9,8 @@ public static class AdvertiseRiderBundledPlugin
   [BuildStep]
   public static RiderBundledProductArtifact ShipEfCoreWithRider()
   {
-    return new RiderBundledProductArtifact(
+    return RiderBundledProductArtifact.CreateCompiledIntoBackendHost(
       EfCoreInRiderProduct.ProductTechnicalName,
-      EfCoreInRiderProduct.ThisSubplatformName,
-      RiderLocations.DotFilesFolder);
+      EfCoreInRiderProduct.ThisSubplatformName);
   }
 }
