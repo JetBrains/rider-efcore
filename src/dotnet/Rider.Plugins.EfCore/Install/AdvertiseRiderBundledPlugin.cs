@@ -13,7 +13,6 @@ public static class AdvertiseRiderBundledPlugin
     return new RiderBundledProductArtifact(
       EfCoreInRiderProduct.ProductTechnicalName,
       EfCoreInRiderProduct.ThisSubplatformName,
-      RiderLocations.DotFilesFolder,
-      allowCommonPluginFiles: false);
+      RiderLocations.DotFilesFolder);
   }
 }
